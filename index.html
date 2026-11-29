@@ -31,6 +31,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  /* 本番ドメイン以外（ローカルでの表示確認など）では計測しない */
+  if (!/(^|\.)mfwork-jp\.com$/.test(location.hostname)) { window['ga-disable-G-CSY0PHVM42'] = true; }
   gtag('js', new Date());
   gtag('config', 'G-CSY0PHVM42');
 </script>
