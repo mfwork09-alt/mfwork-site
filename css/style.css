@@ -430,6 +430,34 @@ ul { list-style: none; }
 .service-cta { margin-top: 26px; text-align: center; }
 .service-cta .btn { padding: 12px 32px; font-size: 0.9rem; }
 
+/* サービス内の各メニューへのページ内リンク。
+   外枠は記事の目次（.toc）をそのまま使い、中身だけを並べ直している。
+   PCは3列、スマートフォンは1列（ページ下部のメディアクエリ）。 */
+.toc.menu-nav { margin-bottom: 28px; }
+.menu-nav ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.menu-nav a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 100%;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  color: var(--navy);
+  line-height: 1.6;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.menu-nav a:hover { opacity: 1; border-color: var(--accent); box-shadow: var(--shadow); }
+.menu-nav a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.menu-nav .mn-lead { font-size: 0.8rem; color: var(--text-sub); }
+.menu-nav .mn-name { font-size: 0.95rem; font-weight: 700; }
+.menu-nav .mn-price { font-size: 0.86rem; font-weight: 700; color: var(--accent); }
+
 /* ---------- Trust bar (TOP) ---------- */
 .trust-bar { background: var(--white); border-bottom: 1px solid var(--line); padding: 36px 0 32px; }
 .trust-grid {
@@ -508,7 +536,7 @@ ul { list-style: none; }
 .price-caption { margin-top: 16px; font-size: 0.85rem; color: var(--text-sub); }
 
 /* ---------- Case study ---------- */
-.case-block[id], .service-block[id], .article-body h2[id] { scroll-margin-top: 88px; }
+.case-block[id], .service-block[id], .article-body h2[id], .service-sub[id] { scroll-margin-top: 88px; }
 .case-block {
   background: var(--white);
   border-radius: var(--radius);
@@ -1364,6 +1392,21 @@ body.lightbox-open { overflow: hidden; }
   padding: 4px 10px;
   border-radius: 999px;
 }
+/* サムネイルの上に動画の内容を文字で出す。
+   リンクの読み上げ名にもなるため、リンク単体でも何の動画か分かる */
+.video-embed-title {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 14px;
+  z-index: 1;
+  color: var(--white);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 8px rgba(19, 31, 56, 0.7);
+}
 .video-embed figcaption {
   font-size: 0.82rem;
   color: var(--text-sub);
@@ -1954,4 +1997,10 @@ body.lightbox-open { overflow: hidden; }
   .price-box .price-main small { display: block; margin: 6px 0 0; }
   .case-cta a { flex: 1 1 100%; text-align: center; }
   .section { padding: 56px 0; }
+
+  /* メニューへのページ内リンクは、横に並べると文字が潰れるため縦1列にする */
+  .toc.menu-nav { padding: 20px 18px; }
+  .menu-nav ul { grid-template-columns: 1fr; }
+  /* 画面が狭いとサムネイルも小さくなるので、重ねる文字も合わせて下げる */
+  .video-embed-title { left: 12px; right: 12px; bottom: 10px; font-size: 0.84rem; }
 }
