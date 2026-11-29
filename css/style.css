@@ -1289,6 +1289,9 @@ body.lightbox-open { overflow: hidden; }
   max-width: 320px;
   margin: 30px auto 0;
 }
+/* 横長（16:9）の動画用。縦型のショート動画と同じ部品を使い回すための指定 */
+.video-embed.is-wide { max-width: 640px; }
+.video-embed.is-wide .video-embed-stage { aspect-ratio: 16 / 9; }
 .video-embed-stage {
   position: relative;
   aspect-ratio: 9 / 16;
