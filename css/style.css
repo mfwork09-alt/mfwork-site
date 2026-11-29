@@ -1182,7 +1182,8 @@ body.lightbox-open { overflow: hidden; }
   padding: 10px 14px;
   cursor: pointer;
 }
-.checkbox-grid input { accent-color: var(--accent); width: 16px; height: 16px; }
+/* 項目名が長いとき、flexで四角が潰れないようにする */
+.checkbox-grid input { accent-color: var(--accent); width: 16px; height: 16px; flex: 0 0 auto; }
 .form-row textarea.compact { min-height: 106px; }
 .field-hint {
   font-size: 0.82rem;
