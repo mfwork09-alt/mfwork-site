@@ -553,6 +553,26 @@ ul { list-style: none; }
   border-top: 1px solid var(--line);
 }
 .case-figure a { display: block; }
+
+/* ABOUTの支援領域の図。インラインSVGなので、文字色と書体はページから継承する */
+.venn-figure {
+  margin: 32px auto 0;
+  max-width: 460px;
+  text-align: center;
+}
+.venn-figure svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  color: var(--navy);
+  font-family: var(--font);
+}
+.venn-figure figcaption {
+  font-size: 0.85rem;
+  color: var(--text-sub);
+  margin-top: 12px;
+  line-height: 1.9;
+}
 .case-figure a:hover { opacity: 0.92; }
 .zoom-hint { margin-left: 6px; color: var(--accent); font-weight: 600; }
 .is-zoomable { cursor: zoom-in; }
