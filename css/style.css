@@ -458,6 +458,17 @@ ul { list-style: none; }
 .menu-nav .mn-name { font-size: 0.95rem; font-weight: 700; }
 .menu-nav .mn-price { font-size: 0.86rem; font-weight: 700; color: var(--accent); }
 
+/* トップページのサービス欄に置く紹介動画 */
+.home-video { margin-top: 48px; }
+.home-video-label {
+  text-align: center;
+  font-weight: 700;
+  color: var(--navy);
+  font-size: 0.95rem;
+}
+.home-video .video-embed { margin-top: 14px; }
+.home-video figcaption a { font-weight: 700; white-space: nowrap; }
+
 /* ---------- Trust bar (TOP) ---------- */
 .trust-bar { background: var(--white); border-bottom: 1px solid var(--line); padding: 36px 0 32px; }
 .trust-grid {
