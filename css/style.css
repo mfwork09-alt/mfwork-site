@@ -766,7 +766,18 @@ body.lightbox-open { overflow: hidden; }
 .case-step .flow-steps { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
 /* 運用実績のKPIカード。PCは3列×2行 */
 .case-stats.is-kpi { grid-template-columns: repeat(3, 1fr); }
-.kpi-period { font-size: 0.8rem; color: var(--text-sub); margin-top: 10px; }
+/* 事例の中の補足（集計期間や前提）。本文より小さく、控えめな色にする。
+   .case-step p の指定より強くするため、クラスと要素を重ねて書いている */
+.case-step p.case-note { font-size: 0.8rem; color: var(--text-sub); margin-top: 10px; }
+/* お客様の声の英字ラベル。セクション見出しの en と同じ見え方にそろえる */
+.case-voice-en {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
 @media (max-width: 560px) {
   /* スマートフォンでは2列、さらに狭ければ1列になる */
   .case-stats.is-kpi { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
