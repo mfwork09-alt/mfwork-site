@@ -754,6 +754,23 @@ body.lightbox-open { overflow: hidden; }
 .case-step p, .case-step ul { font-size: 0.95rem; color: var(--text); }
 .case-step ul li { padding-left: 1.2em; position: relative; }
 .case-step ul li::before { content: "・"; position: absolute; left: 0; color: var(--accent); }
+/* 説明が複数段落になる事例では、段落どうしの間を空ける（* { margin: 0 } の打ち消し） */
+.case-step p + p { margin-top: 1em; }
+/* 支援内容の項目が多い事例は2列にする。幅が足りなければ自動で1列に戻る */
+.case-step ul.cols-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 2px 22px;
+}
+/* 事例の中に置く運用プロセス。5段階が3列＋2列に収まる幅にする */
+.case-step .flow-steps { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+/* 運用実績のKPIカード。PCは3列×2行 */
+.case-stats.is-kpi { grid-template-columns: repeat(3, 1fr); }
+.kpi-period { font-size: 0.8rem; color: var(--text-sub); margin-top: 10px; }
+@media (max-width: 560px) {
+  /* スマートフォンでは2列、さらに狭ければ1列になる */
+  .case-stats.is-kpi { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+}
 
 /* ---------- About ---------- */
 .profile-card {
