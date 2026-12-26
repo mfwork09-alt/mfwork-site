@@ -808,6 +808,26 @@ body.lightbox-open { overflow: hidden; }
 }
 .exp-grid li::before { content: "◆"; color: var(--gold); font-size: 0.7rem; margin-top: 6px; }
 
+/* ABOUTの「資格・受賞・修了講座」を種類ごとに分ける小見出し。
+   コースとゼミが同じ名前で並んでも、別物だと分かるようにするための指定。 */
+.exp-sub {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-sub);
+  letter-spacing: 0.04em;
+  margin: 24px 0 10px;
+}
+.exp-sub:first-of-type { margin-top: 0; }
+
+/* 修了証書の画像。幅が足りなければ自動で折り返す */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.cert-grid .case-figure { margin: 0; }
+
 /* ---------- Steps (FLOW) ---------- */
 .flow-steps {
   list-style: none;
