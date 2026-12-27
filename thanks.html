@@ -22,6 +22,10 @@
   if (!/(^|\.)mfwork-jp\.com$/.test(location.hostname)) { window['ga-disable-G-CSY0PHVM42'] = true; }
   gtag('js', new Date());
   gtag('config', 'G-CSY0PHVM42');
+  /* 問い合わせ完了。ssgformの「送信後転送先URL」でこのページが開かれたときに送られる。
+     generate_lead はGA4の推奨イベント名で、「見込み顧客の発掘」レポートに反映される。
+     計測するにはGA4の管理画面で generate_lead をキーイベントに登録しておくこと */
+  gtag('event', 'generate_lead');
 </script>
 </head>
 <body>
