@@ -488,7 +488,21 @@ ul { list-style: none; }
   line-height: 1.4;
 }
 .trust-grid .t-num em { font-style: normal; color: var(--accent); }
-.trust-grid .t-label { font-size: 0.82rem; color: var(--text-sub); line-height: 1.6; }
+/* ラベルは手打ちの改行をやめて自動で折り返す。
+   1行で収まる項目と2行になる項目が混ざると下端がそろわないので、
+   2行分の高さを最低値として確保している（1.6 × 2行 = 3.2em） */
+.trust-grid .t-label {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-sub);
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+/* タブレット幅では4枚が3枚＋1枚に割れて見栄えが悪いので、2枚×2段にそろえる。
+   520px未満は1列に戻す（2列にすると数字が折り返してしまうため） */
+@media (max-width: 900px) and (min-width: 520px) {
+  .trust-grid { grid-template-columns: repeat(2, 1fr); }
+}
 .trust-note { text-align: center; font-size: 0.75rem; color: var(--text-sub); margin-top: 20px; }
 
 /* ---------- Case CTA ---------- */
