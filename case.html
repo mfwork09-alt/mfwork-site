@@ -193,6 +193,83 @@
       </div>
     </div>
 
+    <div class="case-block" id="case-shiwake-note" data-cat="ai">
+      <span class="case-tag" style="margin-right:8px;">AI活用・ツール開発</span>
+      <span class="case-tag" style="background:var(--gold);">2026年12月｜DMM 生成AI CAMP 第29回コンペ 入賞</span>
+      <h3>副業明細 仕分けノート｜AI活用による業務支援ツール開発</h3>
+      <p class="case-lead">
+        副業・フリーランスの方を対象に、クレジットカードなどの利用明細を副業内容に応じて整理し、本人の判断を支援するツール。<br>
+        単なる自動仕分けではなく、仕分け理由の透明性、操作負担の軽減、人による最終判断、品質管理を重視して設計しました。
+      </p>
+      <p style="margin:-8px 0 0;">
+        <a href="https://fukugyo-shiwake-note.netlify.app/" target="_blank" rel="noopener">公開中のツールを開く →</a>
+      </p>
+      <div class="case-step">
+        <h4>開発の内容</h4>
+        <p>
+          明細を「事業候補・私用候補・要判断」の3区分に整理し、それぞれに仕分けの理由を表示します。
+          <strong>最終的な区分は、ツールではなく本人が確定します。</strong>
+          外部APIを使わない単一HTML構成とし、自動テストで品質を検証、引き継ぎ書を整備して継続運用に備えました。
+        </p>
+      </div>
+      <div class="shot-grid">
+        <figure class="case-figure">
+          <img src="img/case-shiwake-input.jpg" alt="副業明細 仕分けノートの入力画面。副業の内容を選択肢から選ぶ" loading="lazy" width="1200" height="1487" style="height:auto;">
+          <figcaption>副業の内容を選ぶ画面<span class="zoom-hint">（タップで拡大）</span></figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="img/case-shiwake-result.jpg" alt="副業明細 仕分けノートの仕分け結果画面。カード明細を3区分に整理し、各行に理由を表示" loading="lazy" width="1200" height="1312" style="height:auto;">
+          <figcaption>仕分け結果（カード明細）<span class="zoom-hint">（タップで拡大）</span></figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="img/case-shiwake-bank.jpg" alt="副業明細 仕分けノートの仕分け結果画面。列構成の異なる銀行明細にも対応" loading="lazy" width="1200" height="1312" style="height:auto;">
+          <figcaption>仕分け結果（銀行明細）<span class="zoom-hint">（タップで拡大）</span></figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="img/case-shiwake-review.jpg" alt="副業明細 仕分けノートの要判断の確認画面。1件ずつ理由とヒントを見て本人が区分を確定する" loading="lazy" width="1200" height="1035" style="height:auto;">
+          <figcaption>「要判断」を本人が確認する画面<span class="zoom-hint">（タップで拡大）</span></figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:10px;">
+        ※ 画面はすべてダミーデータで撮影したものです。実際の明細や個人情報は含まれていません。
+      </p>
+      <div class="case-step">
+        <h4>実装した機能</h4>
+        <ul>
+          <li>副業内容に応じた明細の仕分け</li>
+          <li>事業候補・私用候補・要判断の3区分</li>
+          <li>仕分け理由の可視化</li>
+          <li>本人による確認・確定</li>
+          <li>CSVファイルへの書き出し</li>
+          <li>外部APIを使用しない単一HTML構成</li>
+          <li>自動テストによる品質検証</li>
+          <li>継続運用を意識した引き継ぎ書の整備</li>
+        </ul>
+      </div>
+      <div class="case-step">
+        <span class="case-voice-en">REVIEW</span>
+        <h4>審査員からの評価</h4>
+        <blockquote class="case-voice">
+          「選んで付け外しするだけで1〜2分で入力でき、各項目の下の『反応する言葉の例』で、
+          チェックが仕分けにどう効くかが分かる入口でした。引き継ぎ書と自動テストまで整えた進め方も堅実です。
+          あえて改善点をあげるとすれば、『仕事でも使う』を選べる項目があると、飲食などの見落としがさらに減ります」
+          <footer>― DMM 生成AI CAMP 第29回コンペ 審査員評価より</footer>
+        </blockquote>
+      </div>
+      <p class="case-summary">
+        AIに判断を任せきりにするのではなく、<strong>利用者自身が納得して判断できる仕組み</strong>を設計しました。
+        自動テストや引き継ぎ書を整備し、開発後の品質管理や継続的な改善にも配慮しています。
+        同じ考え方で、業務に合わせたツールの設計・開発もご相談いただけます。
+      </p>
+      <p style="margin-top:16px;">
+        ※ 本ツールは明細整理を支援するものであり、税務上の判断や経費該当性を確定するものではありません。
+      </p>
+      <div class="case-cta">
+        <a href="service.html#service04">この事例に関連するサービスを見る</a>
+        <a href="contact.html" class="primary">同じようなお悩みを相談する</a>
+      </div>
+    </div>
+
     <div class="case-block" id="case-mfwork" data-cat="ai web">
       <span class="case-tag">AI活用・HP制作</span>
       <h3>MFWORK公式サイト（当サイト）｜生成AIを活用したホームページ制作</h3>

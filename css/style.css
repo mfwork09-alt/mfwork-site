@@ -870,6 +870,15 @@ body.lightbox-open { overflow: hidden; }
 }
 .cert-grid .case-figure { margin: 0; }
 
+/* アプリの画面キャプチャ。縦長なので証書より1枚あたりを広く取る */
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.shot-grid .case-figure { margin: 0; }
+
 /* ---------- Steps (FLOW) ---------- */
 .flow-steps {
   list-style: none;
